@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descubre México</title>
+
+  <style>
+    .logo-fixed {
+      position: fixed;
+      top: 15px;
+      left: 15px;
+      z-index: 9999;
+    }
+
+    .logo-fixed img {
+      width: 80px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="logo-fixed">
+  <img src="c:/Users/SC3-2/Downloads/WhatsApp Image 2025-12-04 at 12.30.02 PM.jpeg" alt="Logo">
+</div>
+
+<!-- TODO TU CÓDIGO VA AQUÍ… -->
+
+</body>
+</html>
+
+
+
+  <!-- ESTILOS UNIDOS -->
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; }
+    header { background: #006400; color: white; padding: 20px; text-align: center; }
+    nav { background: #008000; padding: 10px; display: flex; justify-content: center; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; margin: 10px; padding: 8px 12px; background: #0a8a0a; border-radius: 6px; }
+    nav a:hover { background: #0f0; color: black; }
+
+    section { padding: 20px; background: white; margin: 20px auto; width: 95%; max-width: 1100px;
+      border-radius: 10px; }
+
+    h2 { color: #006400; }
+
+    /* CARDS */
+    .cards, section .card { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+
+    .card { background: #fff; padding: 10px; border-radius: 10px; box-shadow: 0 0 8px #aaa; }
+    .card img { width: 100%; border-radius: 10px; transition: transform .3s; }
+    .card img:hover { transform: scale(1.05); }
+
+    /* TABLA */
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    table, th, td { border: 1px solid #aaa; }
+    th { background: #006400; color: white; padding: 10px; }
+    td { padding: 10px; }
+
+    /* CARRUSEL */
+    .carousel { width: 100%; overflow: hidden; border-radius: 10px; }
+    .carousel img { width: 100%; height: 350px; object-fit: cover; }
+
+    .controls { display: flex; justify-content: center; gap: 20px; margin-top: 10px; }
+    .btn { padding: 10px 15px; background: #006400; color: white; cursor: pointer; border-radius: 6px; }
+    .btn:hover { background: #0a0; }
+
+    footer { text-align: center; padding: 20px; background: #006400; color: white; margin-top: 30px; }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Descubre México</h1>
+  <p>Explora destinos, cultura, historia y más.</p>
+</header>
+
+<nav>
+  <a href="#carrusel">Carrusel</a>
+  <a href="#pueblos">Pueblos Mágicos</a>
+  <a href="#tablas">Tabla</a>
+  <a href="#asistente">Asistente de viaje</a>
+  <a href="#video">Video</a>
+  <a href="#mapa">Mapa</a>
+  <a href="#historia">Historia</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- CARRUSEL -->
+<section id="carrusel">
+  <h2>Carrusel de paisajes</h2>
+
+  <div class="carousel">
+    <img id="slide" src="https://i.imgur.com/Jp3vZ4e.jpeg">
+  </div>
+
+  <div class="controls">
+    <button class="btn" onclick="prev()">Anterior</button>
+    <button class="btn" onclick="next()">Siguiente</button>
+  </div>
+</section>
+
+<script>
+let images = [
+  "c:/Users/SC3-2/Documents/turistico/images (1).jpg",
+  "c:/Users/SC3-2/Documents/turistico/1977afb6-city-45909-166f93c25fa.jpg",
+  "c:/Users/SC3-2/Documents/turistico/bacalar-excursion-from-costa-maya.jpg",
+  "c:/Users/SC3-2/Documents/turistico/bf (1).jpg",
+  "c:/Users/SC3-2/Documents/turistico/bf (1).jpg",
+  "c:/Users/SC3-2/Documents/turistico/caption.jpg",
+  "c:/Users/SC3-2/Documents/turistico/Centro_de_Taxco,_Guerrero-_Taxco_Center,_Guerrero_(24923347055).jpg",
+  "c:/Users/SC3-2/Documents/turistico/Centro-Historico-de-Comala_web.jpg",
+  "c:/Users/SC3-2/Documents/turistico/chignahuapan5.png"
+];
+
+
+  let index = 0;
+
+  function show(){ document.getElementById("slide").src = images[index]; }
+  function next(){ index = (index + 1) % images.length; show(); }
+  function prev(){ index = (index - 1 + images.length) % images.length; show(); }
+
+  setInterval(next, 4000);
+</script>
+
+<!-- PUEBLOS MÁGICOS (TUS IMÁGENES LOCALES) -->
+<section id="pueblos">
+  <h2>Pueblos Mágicos</h2>
+
+  <div class="cards">
+
+    <!-- TUS 4 CARDS ORIGINALES (NO TOCADOS) -->
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.17.48 PM.jpeg" alt="Puebla">
+      <h3>Puebla</h3>
+      <p>Puebla es una ciudad colonial famosa por su arquitectura barroca y gastronomía.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.21.52 PM.jpeg" alt="Cuetzalan">
+      <h3>Cuetzalan</h3>
+      <p>Rodeado de montañas, cascadas y tradiciones indígenas.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.24.16 PM.jpeg" alt="Zacatlán">
+      <h3>Zacatlán de las Manzanas</h3>
+      <p>Famoso por sidra artesanal y paisajes serranos.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.26.11 PM.jpeg" alt="Orizaba">
+      <h3>Orizaba</h3>
+      <p>Teleférico, río, historia y arquitectura europea.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.27.33 PM.jpeg" alt="Bacalar">
+      <h3>Bacalar</h3>
+      <p>Quintana Roo — Famoso por la Laguna de los Siete Colores y sus aguas cristalinas.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.29.13 PM.jpeg" alt="Tulum">
+      <h3>Tulum</h3>
+      <p>Quintana Roo — Playas paradisíacas y ruinas mayas frente al mar Caribe.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.30.25 PM.jpeg" alt="Taxco">
+      <h3>Taxco de Alarcón</h3>
+      <p>Guerrero — Capital de la plata, calles coloniales y el Cristo monumental.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.31.23 PM (1).jpeg" alt="San Cristóbal de las Casas">
+      <h3>San Cristóbal de las Casas</h3>
+      <p>Chiapas — Arquitectura colonial y tradición indígena tzotzil y tzeltal.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.32.04 PM.jpeg" alt="Pátzcuaro">
+      <h3>Pátzcuaro</h3>
+      <p>Michoacán — Tradiciones purépechas y celebración del Día de Muertos.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.33.22 PM.jpeg" alt="Izamal">
+      <h3>Izamal</h3>
+      <p>Yucatán — La Ciudad Amarilla, mezcla de cultura maya y colonial.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.34.40 PM.jpeg" alt="Tequila">
+      <h3>Tequila</h3>
+      <p>Jalisco — Cuna del tequila, rodeado de campos de agave azul.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.35.39 PM.jpeg" alt="Real de Catorce">
+      <h3>Real de Catorce</h3>
+      <p>San Luis Potosí — Pueblo minero místico en el desierto de Wirikuta.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.36.48 PM.jpeg" alt="Bernal">
+      <h3>Bernal</h3>
+      <p>Querétaro — Hogar de la Peña de Bernal, uno de los monolitos más grandes del mundo.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.39.55 PM.jpeg" alt="Xilitla">
+      <h3>Xilitla</h3>
+      <p>San Luis Potosí — Jardín Surrealista de Edward James y paisajes selváticos.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.41.35 PM.jpeg" alt="Valle de Bravo">
+      <h3>Valle de Bravo</h3>
+      <p>Estado de México — Lago, parapente y la mariposa monarca en invierno.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.40.47 PM.jpeg" alt="Mazamitla">
+      <h3>Mazamitla</h3>
+      <p>Jalisco — Bosques, cabañas y clima de montaña.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.42.55 PM.jpeg" alt="Tepoztlán">
+      <h3>Tepoztlán</h3>
+      <p>Morelos — Pueblo místico, mercados artesanales y el cerro del Tepozteco.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.43.23 PM.jpeg" alt="Valladolid">
+      <h3>Valladolid</h3>
+      <p>Yucatán — Cenotes, arquitectura colonial y gastronomía tradicional.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.44.22 PM.jpeg" alt="Aquismón">
+      <h3>Aquismón</h3>
+      <p>San Luis Potosí — Puerta a la Huasteca Potosina y sus cascadas.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.45.17 PM.jpeg" alt="Atlixco">
+      <h3>Atlixco</h3>
+      <p>Puebla — Jardines florales y vista al volcán Popocatépetl.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.46.10 PM.jpeg" alt="Dolores Hidalgo">
+      <h3>Dolores Hidalgo</h3>
+      <p>Guanajuato — Cuna de la Independencia y tradición artesanal.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.46.51 PM.jpeg" alt="Todos Santos">
+      <h3>Todos Santos</h3>
+      <p>Baja California Sur — Pueblo bohemio, playas y el famoso Hotel California.</p>
+    </div>
+
+    <div class="card">
+      <img src="c:\Users\SC3-2\Downloads\WhatsApp Image 2025-12-04 at 12.47.46 PM.jpeg" alt="Mitla">
+      <h3>San Pablo Villa de Mitla</h3>
+      <p>Oaxaca — Ciudad sagrada zapoteca y complejos arqueológicos únicos.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- TABLA -->
+<section id="tablas">
+  <h2>Tabla comparativa de destinos</h2>
+
+  <table>
+    <tr><th>Lugar</th><th>Estado</th><th>Atractivo</th></tr>
+    <tr><td>Puebla</td><td>Puebla</td><td>Catedral / Gastronomía</td></tr>
+    <tr><td>Tulum</td><td>Quintana Roo</td><td>Playas y ruinas</td></tr>
+    <tr><td>Taxco</td><td>Guerrero</td><td>Platería artesanal</td></tr>
+    <tr><td>Bacalar</td><td>Quintana Roo</td><td>Laguna de los Siete Colores</td></tr>
+    <tr><td>Cuetzalan</td><td>Puebla</td><td>Cascadas y tradiciones indígenas</td></tr>
+    <tr><td>Zacatlán de las Manzanas</td><td>Puebla</td><td>Sidra artesanal y paisajes serranos</td></tr>
+    <tr><td>Orizaba</td><td>Veracruz</td><td>Teleférico y arquitectura europea</td></tr>
+    <tr><td>San Cristóbal de las Casas</td><td>Chiapas</td><td>Arquitectura colonial y cultura indígena</td></tr>
+    <tr><td>Pátzcuaro</td><td>Michoacán</td><td>Tradiciones purépechas y Día de Muertos</td></tr>
+    <tr><td>Izamal</td><td>Yucatán</td><td>Ciudad amarilla y cultura maya</td></tr>
+    <tr><td>Tequila</td><td>Jalisco</td><td>Campos de agave y destilerías</td></tr>
+    <tr><td>Real de Catorce</td><td>San Luis Potosí</td><td>Pueblo minero místico</td></tr>
+    <tr><td>Bernal</td><td>Querétaro</td><td>Peña de Bernal y turismo de aventura</td></tr>
+    <tr><td>Xilitla</td><td>San Luis Potosí</td><td>Jardín surrealista y selva</td></tr>
+    <tr><td>Valle de Bravo</td><td>Estado de México</td><td>Lago, parapente y mariposa monarca</td></tr>
+    <tr><td>Mazamitla</td><td>Jalisco</td><td>Bosques y cabañas de montaña</td></tr>
+    <tr><td>Tepoztlán</td><td>Morelos</td><td>Pueblo místico y cerro del Tepozteco</td></tr>
+    <tr><td>Valladolid</td><td>Yucatán</td><td>Cenotes y arquitectura colonial</td></tr>
+    <tr><td>Aquismón</td><td>San Luis Potosí</td><td>Huasteca Potosina y cascadas</td></tr>
+    <tr><td>Atlixco</td><td>Puebla</td><td>Jardines florales y volcán Popocatépetl</td></tr>
+    <tr><td>Dolores Hidalgo</td><td>Guanajuato</td><td>Cuna de la Independencia y artesanías</td></tr>
+    <tr><td>Todos Santos</td><td>Baja California Sur</td><td>Pueblo bohemio y playas</td></tr>
+    <tr><td>San Pablo Villa de Mitla</td><td>Oaxaca</td><td>Zona arqueológica zapoteca</td></tr>
+
+  </table>
+</section>
+
+<!-- ASISTENTE VIRTUAL -->
+<section id="asistente" style="padding: 40px 20px; background:#e0ffe0; border-radius:15px; max-width:900px; margin:40px auto; box-shadow:0 0 20px #aaa;">
+  <h2 style="text-align:center; font-size:2em; color:#006400; margin-bottom:20px;">Asistente de viaje</h2>
+  <p style="text-align:center; font-size:1.1em;">Escribe tu pregunta y te daré sugerencias:</p>
+
+  <div style="display:flex; justify-content:center; gap:10px; margin-bottom:20px; flex-wrap:wrap;">
+    <input type="text" id="userInput" placeholder="Ej: ¿Qué debo llevar? o ¿Qué lugar recomiendas?" 
+           style="width:70%; padding:12px; font-size:1.1em; border-radius:8px; border:1px solid #006400;">
+    <button onclick="responder()" 
+            style="padding:12px 20px; font-size:1.1em; background:#006400; color:white; border:none; border-radius:8px; cursor:pointer; transition:0.3s;">
+      Preguntar
+    </button>
+  </div>
+
+  <div id="respuesta" style="min-height:120px; padding:15px; border:2px solid #006400; border-radius:10px; background:#f9fff9; font-size:1.1em; line-height:1.5;">
+    <!-- La respuesta aparecerá aquí -->
+  </div>
+</section>
+
+<script>
+  // Lista de cosas para llevar
+  const cosasParaLlevar = [
+    "Ropa ligera",
+    "Protector solar",
+    "Dinero extra",
+    "Power Bank",
+    "Botella de agua"
+  ];
+
+  // Lista completa de destinos de tu tabla y cards
+  const destinos = [
+    { lugar: "Puebla", estado: "Puebla", atractivo: "Catedral / Gastronomía" },
+    { lugar: "Tulum", estado: "Quintana Roo", atractivo: "Playas y ruinas" },
+    { lugar: "Taxco", estado: "Guerrero", atractivo: "Platería artesanal" },
+    { lugar: "Bacalar", estado: "Quintana Roo", atractivo: "Laguna de los Siete Colores" },
+    { lugar: "Cuetzalan del Progreso", estado: "Puebla", atractivo: "Cascadas y tradiciones" },
+    { lugar: "Zacatlán de las Manzanas", estado: "Puebla", atractivo: "Sidra artesanal y paisajes" },
+    { lugar: "Orizaba", estado: "Veracruz", atractivo: "Teleférico y arquitectura" },
+    { lugar: "San Cristóbal de las Casas", estado: "Chiapas", atractivo: "Arquitectura colonial y cultura indígena" },
+    { lugar: "Pátzcuaro", estado: "Michoacán", atractivo: "Tradiciones purépechas y Día de Muertos" },
+    { lugar: "Izamal", estado: "Yucatán", atractivo: "Ciudad amarilla y cultura maya" },
+    { lugar: "Tequila", estado: "Jalisco", atractivo: "Campos de agave y destilerías" },
+    { lugar: "Real de Catorce", estado: "San Luis Potosí", atractivo: "Pueblo minero místico" },
+    { lugar: "Bernal", estado: "Querétaro", atractivo: "Peña de Bernal y turismo de aventura" },
+    { lugar: "Xilitla", estado: "San Luis Potosí", atractivo: "Jardín surrealista y selva" },
+    { lugar: "Valle de Bravo", estado: "Estado de México", atractivo: "Lago, parapente y mariposa monarca" },
+    { lugar: "Mazamitla", estado: "Jalisco", atractivo: "Bosques y cabañas de montaña" },
+    { lugar: "Tepoztlán", estado: "Morelos", atractivo: "Pueblo místico y cerro del Tepozteco" },
+    { lugar: "Valladolid", estado: "Yucatán", atractivo: "Cenotes y arquitectura colonial" },
+    { lugar: "Aquismón", estado: "San Luis Potosí", atractivo: "Huasteca Potosina y cascadas" },
+    { lugar: "Atlixco", estado: "Puebla", atractivo: "Jardines florales y volcán Popocatépetl" },
+    { lugar: "Dolores Hidalgo", estado: "Guanajuato", atractivo: "Cuna de la Independencia y artesanías" },
+    { lugar: "Todos Santos", estado: "Baja California Sur", atractivo: "Pueblo bohemio y playas" },
+    { lugar: "San Pablo Villa de Mitla", estado: "Oaxaca", atractivo: "Zona arqueológica zapoteca" }
+  ];
+
+  function responder() {
+    const input = document.getElementById("userInput").value.toLowerCase();
+    const respuestaDiv = document.getElementById("respuesta");
+
+    if(input.includes("llevar") || input.includes("que llevar") || input.includes("cosas")) {
+      let listaHTML = "<ul>";
+      cosasParaLlevar.forEach(item => { listaHTML += `<li>${item}</li>`; });
+      listaHTML += "</ul>";
+      respuestaDiv.innerHTML = `<strong>Te recomiendo llevar:</strong> ${listaHTML}`;
+
+    } else if(input.includes("lugar") || input.includes("recomienda") || input.includes("mejor destino")) {
+      const randomIndex = Math.floor(Math.random() * destinos.length);
+      const destino = destinos[randomIndex];
+      respuestaDiv.innerHTML = `<strong>Te recomiendo visitar:</strong> ${destino.lugar} (${destino.estado}) - ${destino.atractivo}`;
+
+    } else if(input.trim() === "") {
+      respuestaDiv.innerHTML = "Escribe una pregunta para que pueda ayudarte.";
+
+    } else {
+      respuestaDiv.innerHTML = "Lo siento, solo puedo dar consejos sobre qué llevar o recomendar un destino.";
+    }
+  }
+</script>
+
+
+
+<section id="video">
+  <h2>Video</h2>
+  <video width="30%", height="400" controls>
+    <source src="c:\Users\SC3-2\Downloads\202511131319.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+</section>
+
+<section id="mapa">
+  <h2>Mapa de México</h2>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7258674.282585024!2d-113.768478!3d23.6327505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f92ed8df8771%3A0x4b88364e1242d5e1!2sMéxico!5e0!3m2!1ses!2smx!4v1700170000000!5m2!1ses!2smx"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+
+<!-- HISTORIA -->
+<section id="historia">
+  <h2>Historia de México</h2>
+
+  <p>
+    México posee una historia milenaria, marcada por civilizaciones que dejaron huella en arquitectura, astronomía y arte. 
+    Los <strong>olmecas</strong> (c. 1500–400 a.C.) son conocidos por sus colosales cabezas de piedra y se consideran la "cultura madre" de Mesoamérica. 
+    Los <strong>mayas</strong> desarrollaron un calendario preciso y una escritura jeroglífica compleja, mientras que los 
+    <strong>mexicas</strong> fundaron Tenochtitlán en 1325, construyendo templos, canales y mercados impresionantes.
+  </p>
+
+  <p>
+    Durante la <strong>época colonial</strong> (1521–1821), los españoles mezclaron sus tradiciones con las indígenas, 
+    creando un mestizaje único. Un dato curioso: la ciudad de México se construyó sobre el antiguo lago de Texcoco, 
+    ¡lo que la hace una de las ciudades más grandes construidas sobre agua en el mundo!
+  </p>
+
+  <p>
+    La <strong>Independencia de México</strong> comenzó el 16 de septiembre de 1810 con el famoso "Grito de Dolores" de Miguel Hidalgo. 
+    ¿Sabías que el estandarte original de Hidalgo era la Virgen de Guadalupe?  
+    Tras 11 años de lucha, México logró su independencia en 1821.
+  </p>
+
+  <p>
+    En el siglo XX, la <strong>Revolución Mexicana</strong> (1910–1920) cambió la historia del país. 
+    Figuras como Emiliano Zapata y Pancho Villa promovieron reformas agrarias y sociales. 
+    Un dato curioso: el muralismo mexicano, con artistas como Diego Rivera y José Clemente Orozco, surgió como expresión de la revolución y los ideales de justicia social.
+  </p>
+
+  <p>
+    Hoy, México conserva un rico patrimonio cultural y natural: tiene más de 35 sitios reconocidos por la UNESCO, 
+    desde las pirámides de Teotihuacán hasta los ecosistemas del desierto de Sonora.  
+    También celebra tradiciones únicas, como el <strong>Día de Muertos</strong>, donde altares y ofrendas honran a los ancestros, 
+    combinando creencias prehispánicas y católicas.
+  </p>
+
+  <p>
+    Datos curiosos:  
+    <ul>
+      <li>El chocolate, el maíz y el chile tienen su origen en México.</li>
+      <li>Chichén Itzá tiene un juego de luz y sombra que parece un “serpiente descendiendo” durante los equinoccios.</li>
+      <li>El ajolote, famoso anfibio mexicano, puede regenerar extremidades completas.</li>
+      <li>El Metro de Ciudad de México es uno de los más grandes y usados del mundo.</li>
+    </ul>
+  </p>
+
+</section>
+
+<section id="whatsapp">
+  <h2>Únete a nuestro grupo de WhatsApp</h2>
+  <p>Escanea el código QR para acceder directamente:</p>
+  <img 
+    src="https://api.qrserver.com/v1/create-qr-code/?data=https://chat.whatsapp.com/KjgJhZ0LmzFHm9WWZ3UL8V&size=200x200" 
+    alt="Código QR para grupo de WhatsApp">
+</section>
